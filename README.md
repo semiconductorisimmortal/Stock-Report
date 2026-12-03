@@ -9,13 +9,13 @@
 ## 최신 보고서 · 바로 읽기
 
 <!-- PREMARKET_LATEST_START: update only this section after successful premarket report commit -->
-### 📈 2026-12-02 미국 증시 개장 전 심층 브리핑
+### 📈 2026-12-03 미국 증시 개장 전 심층 브리핑
 
-**2026.12.02 (수) · 자료 확인 22:17 KST**
+**2026.12.03 (목) · 자료 확인 22:15 KST**
 
-> 직전장 S&P 500 +0.81%·Nasdaq 100 +1.69%·SOX +4.71%와 오늘 Nasdaq 100 선물 -0.71%를 분리했습니다. 강한 ISM·JOLTS 이후 5%대 금리, Nvidia 의회 리스크, Marvell 인수 부담과 Salesforce·Snowflake 실적을 분석했습니다.
+> 전일 S&P 500은 -0.04%로 보합이었지만 Nasdaq 100 -0.57%·SOX -2.59%로 기술주 약세가 집중됐습니다. Salesforce·Snowflake의 엇갈린 AI 수익화, Nvidia 청문회, PQC 전환 권고와 고용·ISM 이벤트를 지수별로 분석했습니다.
 
-### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-02_미국증시_개장전.md)**
+### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-03_미국증시_개장전.md)**
 
 월요일–금요일 · 22:15 KST 발행 예정
 <!-- PREMARKET_LATEST_END -->
@@ -35,6 +35,7 @@ PAWlicy의 world-model latent action pretraining, RoboProbe의 물리 위반 평
 | 분석 기준일 (KST) | 카테고리 | 보고서 | 작성 방식 |
 | :--- | :--- | :--- | :--- |
 <!-- ARCHIVE_ROWS_START: insert new verified report rows directly below table header, preserve old rows -->
+| 2026-12-03 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-03_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-02 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-02_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-01 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-01_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-11-30 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-11-30_미국증시_개장전.md) | 당일 자료 검증·발행 |
