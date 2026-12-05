@@ -21,9 +21,9 @@
 <!-- PREMARKET_LATEST_END -->
 
 <!-- PHYSICAL_AI_LATEST_START: update only this section after successful weekly report commit -->
-### 🤖 2026-11-28 AI · Physical AI 주간 심층 리포트
-PAWlicy의 world-model latent action pretraining, RoboProbe의 물리 위반 평가, GPT-6.2 단백질 설계, Siren sandbox escape, Switchcraft agent routing을 분석했습니다. Simulation·wet-lab·의도적 안전 평가의 조건과 독립 재현 상태를 구분했습니다.
-### **[→ 최신 Physical AI 보고서 바로 읽기](physical-ai/2026-11-28_AI-PhysicalAI_주간.md)**
+### 🤖 2026-12-05 AI · Physical AI 주간 심층 리포트
+RobotZero의 human-only cross-embodiment world model, ADLIB의 on-demand humanoid reasoning, Alpamayo 2 Edge의 robot navigation, Antigravity 문헌 검증, CellGemma를 분석했습니다. Offline replay·simulation·기관 자체 benchmark와 실물 검증의 차이를 구분했습니다.
+### **[→ 최신 Physical AI 보고서 바로 읽기](physical-ai/2026-12-05_AI-PhysicalAI_주간.md)**
 <!-- PHYSICAL_AI_LATEST_END -->
 
 > **발행 참고:** 위 두 보고서는 2026.10.13에 과거 기준 시점으로 재구성한 문서입니다. 정기 예약의 실제 자동 발행 성공을 뜻하지는 않습니다.
@@ -35,6 +35,7 @@ PAWlicy의 world-model latent action pretraining, RoboProbe의 물리 위반 평
 | 분석 기준일 (KST) | 카테고리 | 보고서 | 작성 방식 |
 | :--- | :--- | :--- | :--- |
 <!-- ARCHIVE_ROWS_START: insert new verified report rows directly below table header, preserve old rows -->
+| 2026-12-05 | 🤖 Physical AI | [AI·Physical AI 주간 심층 보고서](physical-ai/2026-12-05_AI-PhysicalAI_주간.md) | 당일 자료 검증·발행 |
 | 2026-12-04 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-04_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-03 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-03_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-02 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-02_미국증시_개장전.md) | 당일 자료 검증·발행 |
