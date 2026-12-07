@@ -9,13 +9,13 @@
 ## 최신 보고서 · 바로 읽기
 
 <!-- PREMARKET_LATEST_START: update only this section after successful premarket report commit -->
-### 📈 2026-12-04 미국 증시 개장 전 심층 브리핑
+### 📈 2026-12-07 미국 증시 개장 전 심층 브리핑
 
-**2026.12.04 (금) · 자료 확인 22:15 KST**
+**2026.12.07 (월) · 자료 확인 22:15 KST**
 
-> 전일 S&P 500 +0.06%·Nasdaq 100 +0.89%·SOX +3.90%와 오늘 S&P 500 선물 -0.6%·Nasdaq 100 선물 -1.8%를 분리했습니다. OpenAI 수익화 우려, Nvidia 수출통제 청문회, 22:30 KST 고용보고서 전 시나리오를 지수별로 분석했습니다.
+> 금요일 S&P 500 -1.47%·Nasdaq 100 -2.59%·SOX -6.40%와 상승 종목 우위의 괴리를 분석했습니다. Nvidia의 10-Q 지연·내부통제 취약점, 고용 -0.6만 명, FOMC 경로와 Broadcom 실적을 지수별로 점검했습니다.
 
-### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-04_미국증시_개장전.md)**
+### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-07_미국증시_개장전.md)**
 
 월요일–금요일 · 22:15 KST 발행 예정
 <!-- PREMARKET_LATEST_END -->
@@ -35,6 +35,7 @@ RobotZero의 human-only cross-embodiment world model, ADLIB의 on-demand humanoi
 | 분석 기준일 (KST) | 카테고리 | 보고서 | 작성 방식 |
 | :--- | :--- | :--- | :--- |
 <!-- ARCHIVE_ROWS_START: insert new verified report rows directly below table header, preserve old rows -->
+| 2026-12-07 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-07_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-05 | 🤖 Physical AI | [AI·Physical AI 주간 심층 보고서](physical-ai/2026-12-05_AI-PhysicalAI_주간.md) | 당일 자료 검증·발행 |
 | 2026-12-04 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-04_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-03 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-03_미국증시_개장전.md) | 당일 자료 검증·발행 |
