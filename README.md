@@ -9,13 +9,13 @@
 ## 최신 보고서 · 바로 읽기
 
 <!-- PREMARKET_LATEST_START: update only this section after successful premarket report commit -->
-### 📈 2026-12-11 미국 증시 개장 전 심층 브리핑
+### 📈 2026-12-14 미국 증시 개장 전 심층 브리핑
 
-**2026.12.11 (금) · 자료 확인 22:15 KST**
+**2026.12.14 (월) · 자료 확인 22:15 KST**
 
-> 전일 S&P 500 -2.91%·Nasdaq 100 -3.25%·SOX -4.69%와 약 95% 종목 하락을 분석했습니다. CPI의 에너지·주거비 괴리, AI 데이터센터 금융 위험, Broadcom·Adobe·Costco 실적과 유가 급락의 기간별 산업 영향을 검증했습니다.
+> 금요일 S&P 500 +0.28%·Nasdaq 100 +1.28%·SOX +4.24%의 반등과 약한 시장 폭을 구분했습니다. Oracle의 AI 투자 금융 구조, NVIDIA 수출규제, PPI·소매판매, Nasdaq 100 정기변경과 Micron 실적 변수를 검증했습니다.
 
-### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-11_미국증시_개장전.md)**
+### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-14_미국증시_개장전.md)**
 
 월요일–금요일 · 22:15 KST 발행 예정
 <!-- PREMARKET_LATEST_END -->
@@ -35,6 +35,7 @@ Robota-RSI의 self-improving robot harness, GPT-6.3 Astra의 capability·safety 
 | 분석 기준일 (KST) | 카테고리 | 보고서 | 작성 방식 |
 | :--- | :--- | :--- | :--- |
 <!-- ARCHIVE_ROWS_START: insert new verified report rows directly below table header, preserve old rows -->
+| 2026-12-14 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-14_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-12 | 🤖 Physical AI | [AI·Physical AI 주간 심층 보고서](physical-ai/2026-12-12_AI-PhysicalAI_주간.md) | 당일 자료 검증·발행 |
 | 2026-12-11 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-11_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-10 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-10_미국증시_개장전.md) | 당일 자료 검증·발행 |
