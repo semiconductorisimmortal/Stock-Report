@@ -9,13 +9,13 @@
 ## 최신 보고서 · 바로 읽기
 
 <!-- PREMARKET_LATEST_START: update only this section after successful premarket report commit -->
-### 📈 2026-12-17 미국 증시 개장 전 심층 브리핑
+### 📈 2026-12-18 미국 증시 개장 전 심층 브리핑
 
-**2026.12.17 (목) · 자료 확인 22:15 KST**
+**2026.12.18 (금) · 자료 확인 22:15 KST**
 
-> 전일 S&P 500 +1.17%·Nasdaq 100 +2.04%·SOX +5.99%와 296/202의 시장 폭 개선을 분석했습니다. H200 수출정책, Apple–Micron $8.5B 계약, 혼합된 소비·생산 지표, Micron 실적과 주택·고용 변수를 검증했습니다.
+> 전일 S&P 500 +3.19%·Nasdaq 100 +4.39%·SOX +8.65%의 반도체 주도 급반등과 416/78의 시장 폭을 분석했습니다. Micron의 기록적 실적과 중국·수출규제 경고, 10년물 5% 근접, 혼합된 고용·주택·물가 신호를 검증했습니다.
 
-### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-17_미국증시_개장전.md)**
+### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-18_미국증시_개장전.md)**
 
 월요일–금요일 · 22:15 KST 발행 예정
 <!-- PREMARKET_LATEST_END -->
@@ -35,6 +35,7 @@ Robota-RSI의 self-improving robot harness, GPT-6.3 Astra의 capability·safety 
 | 분석 기준일 (KST) | 카테고리 | 보고서 | 작성 방식 |
 | :--- | :--- | :--- | :--- |
 <!-- ARCHIVE_ROWS_START: insert new verified report rows directly below table header, preserve old rows -->
+| 2026-12-18 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-18_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-17 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-17_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-16 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-16_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-15 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-15_미국증시_개장전.md) | 당일 자료 검증·발행 |
