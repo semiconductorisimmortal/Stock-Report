@@ -9,15 +9,14 @@
 ## 최신 보고서 · 바로 읽기
 
 <!-- PREMARKET_LATEST_START: update only this section after successful premarket report commit -->
-### 📈 2026-12-23 미국 증시 개장 전 심층 브리핑
+### 📈 2026-12-24 미국 증시 개장 전 심층 브리핑
 
-**2026.12.23 (수) · 자료 확인 22:15 KST**
+**2026.12.24 (목) · 자료 확인 22:19 KST**
 
-> 전일 S&P 500 -0.42%·Nasdaq 100 -1.33%·SOX -4.57%의 반도체 집중 충격과 9개 업종 상승의 내부 회전을 분리해 분석했습니다. 22:30 KST PCE·GDP 데이터, 10년물 5%, 반도체 규제와 SpaceX 수요 보도를 검증했습니다.
+> 12월 23일 S&P 500은 0.82%, Nasdaq 100은 1.22%, SOX는 1.75% 상승했습니다. 미·중 관세 유예 연장과 첨단 칩 수출통제를 구분하고, 11월 근원 PCE와 크리스마스이브 단축장 영향을 분석했습니다.
 
-### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-23_미국증시_개장전.md)**
+### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-24_미국증시_개장전.md)**
 
-월요일–금요일 · 22:15 KST 발행 예정
 <!-- PREMARKET_LATEST_END -->
 
 <!-- PHYSICAL_AI_LATEST_START: update only this section after successful weekly report commit -->
@@ -35,6 +34,7 @@ Anthropic의 대규모 agent-team scaling과 MHS fleet 확장, OpenAI의 인간 
 | 분석 기준일 (KST) | 카테고리 | 보고서 | 작성 방식 |
 | :--- | :--- | :--- | :--- |
 <!-- ARCHIVE_ROWS_START: insert new verified report rows directly below table header, preserve old rows -->
+| 2026-12-24 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-24_미국증시_개장전.md) | 크리스마스이브 단축장 |
 | 2026-12-23 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-23_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-22 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-22_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-21 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-21_미국증시_개장전.md) | 당일 자료 검증·발행 |
