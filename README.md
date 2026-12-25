@@ -9,13 +9,13 @@
 ## 최신 보고서 · 바로 읽기
 
 <!-- PREMARKET_LATEST_START: update only this section after successful premarket report commit -->
-### 📈 2026-12-24 미국 증시 개장 전 심층 브리핑
+### 📈 2026-12-25 미국 증시 크리스마스 휴장 브리핑
 
-**2026.12.24 (목) · 자료 확인 22:19 KST**
+**2026.12.25 (금) · 자료 기준 22:16 KST**
 
-> 12월 23일 S&P 500은 0.82%, Nasdaq 100은 1.22%, SOX는 1.75% 상승했습니다. 미·중 관세 유예 연장과 첨단 칩 수출통제를 구분하고, 11월 근원 PCE와 크리스마스이브 단축장 영향을 분석했습니다.
+> 크리스마스 휴장입니다. 직전 단축장에서 S&P 500 +0.71%, Nasdaq 100 +0.50%, SOX -0.90%였으며, 첨단 칩 수출통제 법안의 서명 의사 표명과 실제 시행 여부를 구분했습니다.
 
-### **[→ 오늘 미국 증시 보고서 바로 읽기](premarket/2026-12-24_미국증시_개장전.md)**
+### **[→ 오늘 휴장 브리핑 바로 읽기](premarket/2026-12-25_미국증시_개장전.md)**
 
 <!-- PREMARKET_LATEST_END -->
 
@@ -34,6 +34,7 @@ Anthropic의 대규모 agent-team scaling과 MHS fleet 확장, OpenAI의 인간 
 | 분석 기준일 (KST) | 카테고리 | 보고서 | 작성 방식 |
 | :--- | :--- | :--- | :--- |
 <!-- ARCHIVE_ROWS_START: insert new verified report rows directly below table header, preserve old rows -->
+| 2026-12-25 | 📈 US Markets | [미국 증시 크리스마스 휴장 브리핑](premarket/2026-12-25_미국증시_개장전.md) | 휴장·직전 단축장 종가 |
 | 2026-12-24 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-24_미국증시_개장전.md) | 크리스마스이브 단축장 |
 | 2026-12-23 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-23_미국증시_개장전.md) | 당일 자료 검증·발행 |
 | 2026-12-22 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-22_미국증시_개장전.md) | 당일 자료 검증·발행 |
