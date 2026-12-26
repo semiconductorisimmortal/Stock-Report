@@ -20,9 +20,12 @@
 <!-- PREMARKET_LATEST_END -->
 
 <!-- PHYSICAL_AI_LATEST_START: update only this section after successful weekly report commit -->
-### 🤖 2026-12-19 AI · Physical AI 주간 심층 리포트
-Anthropic의 대규모 agent-team scaling과 MHS fleet 확장, OpenAI의 인간 감독 측정과 runtime cyber reasoning을 분석했습니다. Google Model Specializer까지 포함해 내부 평가·자동 판정·simulation·물리 장비 검증의 범위를 구분했습니다.
-### **[→ 최신 Physical AI 보고서 바로 읽기](physical-ai/2026-12-19_AI-PhysicalAI_주간.md)**
+### 🤖 2026-12-26 AI · Physical AI 주간 심층 리포트
+**기준일: 2026-12-26 (KST)**
+
+미래 영상으로 학습한 월드 액션 모델은 여러 조작 과제에서 앞섰지만 배경이 바뀌면 VLA보다 약했습니다. GPT-Ada의 제한 공개와 다관절 손 조작·휴머노이드 전신 제어 연구의 실물 검증 범위를 함께 분석했습니다.
+
+### **[→ 최신 Physical AI 보고서 바로 읽기](physical-ai/2026-12-26_AI-PhysicalAI_주간.md)**
 <!-- PHYSICAL_AI_LATEST_END -->
 
 > **발행 참고:** 위 두 보고서는 2026.10.13에 과거 기준 시점으로 재구성한 문서입니다. 정기 예약의 실제 자동 발행 성공을 뜻하지는 않습니다.
@@ -34,6 +37,7 @@ Anthropic의 대규모 agent-team scaling과 MHS fleet 확장, OpenAI의 인간 
 | 분석 기준일 (KST) | 카테고리 | 보고서 | 작성 방식 |
 | :--- | :--- | :--- | :--- |
 <!-- ARCHIVE_ROWS_START: insert new verified report rows directly below table header, preserve old rows -->
+| 2026-12-26 | 🤖 Physical AI | [AI·Physical AI 주간 심층 보고서](physical-ai/2026-12-26_AI-PhysicalAI_주간.md) | 당일 자료 검증·발행 |
 | 2026-12-25 | 📈 US Markets | [미국 증시 크리스마스 휴장 브리핑](premarket/2026-12-25_미국증시_개장전.md) | 휴장·직전 단축장 종가 |
 | 2026-12-24 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-24_미국증시_개장전.md) | 크리스마스이브 단축장 |
 | 2026-12-23 | 📈 US Markets | [미국 증시 개장 전 심층 브리핑](premarket/2026-12-23_미국증시_개장전.md) | 당일 자료 검증·발행 |
